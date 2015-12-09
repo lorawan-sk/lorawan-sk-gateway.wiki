@@ -7,5 +7,7 @@ baud: 115200bps
 piece of data (string):
 
 `
-<packet payload in hex>|packet rssi(int)\n
+<rf packet payload in hex>|packet rssi(int)\n
 `
+
+For rf packet payload format see [[rf_packet_format]]

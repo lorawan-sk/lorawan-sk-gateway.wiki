@@ -1,4 +1,4 @@
-11 bytes long packet
+14 bytes long packet, numbering from left
 
   * byte 0, 1, 2, 3: serial (32 bit unsigned int (https://www.arduino.cc/en/Reference/UnsignedLong)) - assigned serial to the sensor (like assigning public IPv4 adderesses)
   * byte 4, 5: key (2 ascii chars) - type of data being metered (temperature, humidity...) - predefined hashtable for the cloud service

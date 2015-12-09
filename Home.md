@@ -1,2 +1,2 @@
 Welcome to the gateway wiki!
-[[architecture]]
+  * [[architecture]]

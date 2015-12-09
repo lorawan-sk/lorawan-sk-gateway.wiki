@@ -3,3 +3,4 @@ Welcome to the gateway wiki!
   * [[rf_packet_format]]
   * [[rf_operation]]
   * [[legal]]
+  * [[gateway_setup]]

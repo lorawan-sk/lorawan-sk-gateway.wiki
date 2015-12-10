@@ -1,8 +1,8 @@
   * RaspberryPI (whatever version with Ethernet interface) - Farnell: 2461029
   * RPI power supply (5V@1A) - Farnell: 2254794
 
-  * LoRa module (maco@blava.net)
-  * antenna for 868MHz (N-M connector) (maco@blava.net)
+  * LoRa module (maco@blava.net - cca 20 Eur)
+  * antenna for 868MHz (N-M connector) (maco@blava.net) (cca 10 Eur?)
 
   * enclosure (SCAME scame.sk or Pawbol or RF Elements http://www.wificentrum.sk/stationbox-alu_d1540.html)
 

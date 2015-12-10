@@ -5,3 +5,4 @@ Welcome to the gateway wiki!
   * [[rf_operation]]
   * [[legal]]
   * [[gateway_setup]]
+  * [[gateway_hardware]]
